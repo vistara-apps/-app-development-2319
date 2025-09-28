@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: hsl(220, 50%, 98%);
+    --accent: hsl(160, 80%, 45%);
+    --danger: hsl(0, 70%, 50%);
+    --primary: hsl(210, 80%, 55%);
+    --success: hsl(140, 70%, 45%);
+    --surface: hsl(0, 0%, 100%);
+    --warning: hsl(40, 90%, 50%);
+    --text-primary: hsl(220, 45%, 15%);
+    --text-secondary: hsl(220, 25%, 45%);
+  }
+
+  .dark {
+    --bg: hsl(220, 20%, 8%);
+    --surface: hsl(220, 18%, 12%);
+    --text-primary: hsl(220, 15%, 90%);
+    --text-secondary: hsl(220, 10%, 70%);
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text-primary);
+    transition: background-color 0.25s, color 0.25s;
+  }
+}
+
+@layer components {
+  .card {
+    background-color: var(--surface);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px hsla(0, 0%, 0%, 0.12);
+    padding: 20px;
+  }
+
+  .btn-primary {
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.25s cubic-bezier(0.22,1,0.36,1);
+  }
+
+  .btn-primary:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+  }
+}
